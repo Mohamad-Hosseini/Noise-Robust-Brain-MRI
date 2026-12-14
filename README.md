@@ -54,7 +54,7 @@ Brain_Tumor_MRI_Dataset_Final/
 git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
 cd YOUR-REPO
 pip install -r requirements.txt
-jupyter notebook MambaOut_Tiny_Brain_Tumor_Noise_Robustness.ipynb
+jupyter notebook Main.ipynb
 ```
 Then set the dataset paths in `Config`.
 
